@@ -31,7 +31,7 @@ Ensure the following tools are installed:
 ### Run the Application
 
 ```bash
-git clone <repository-url>
+git clone <https://github.com/toriri-ux/Task2_Project_73927_Victoria.git>
 cd Task2Application
 ./mvnw spring-boot:run
 ```
@@ -43,8 +43,21 @@ The server will start at `http://localhost:8080`.
 The application uses an H2 in-memory database. You can access the H2 console at:
 
 ```
-http://localhost:8080/h2-console
+http://localhost:8080/console
 ```
+## Getting Data using postman
+```POST|http://localhost:8080/api/v1/products ```
+
+-Ensure it is using JSON 
+
+-It is in the 'Body' tab
+
+-Syntax : {"name":"Product name"}
+
+## Viewing products
+``` GET|http://localhost:8080/api/v1/products```
+
+-Ensure it is under the 'Params' tab
 
 ## Screenshots
 ![postman post data.jpg](src/main/resources/static/postman%20post%20data.jpg)
